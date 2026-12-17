@@ -1,0 +1,10 @@
+task                           irl_policy_cem       policy_cem  policy_shooting       random_cem  random_shooting           greedy
+hook_reach/task0                    0.85 (20)        0.80 (20)         0.75 (8)         0.88 (8)         0.62 (8)        0.52 (50)
+hook_reach/task1                    0.70 (20)        0.80 (20)         0.88 (8)         0.38 (8)         0.62 (8)        0.52 (50)
+hook_reach/task2                    0.50 (20)        0.55 (20)         0.12 (8)         0.25 (8)         0.50 (8)        0.14 (50)
+constrained_packing/task0           1.00 (20)        0.05 (20)         0.00 (8)         0.25 (8)         0.12 (8)        0.02 (50)
+constrained_packing/task1           0.95 (20)        0.00 (20)         0.00 (8)         0.00 (8)         0.00 (8)        0.02 (50)
+constrained_packing/task2           0.80 (20)        0.00 (20)         0.00 (8)         0.00 (8)         0.00 (8)        0.00 (50)
+rearrangement_push/task0            0.85 (20)        0.90 (20)         0.75 (8)         0.88 (8)         0.38 (8)        0.22 (50)
+rearrangement_push/task1            0.80 (20)        0.75 (20)         0.25 (8)         0.25 (8)         0.00 (8)        0.32 (50)
+rearrangement_push/task2            0.70 (20)        0.10 (20)         0.00 (8)         0.12 (8)         0.00 (8)        0.08 (50)

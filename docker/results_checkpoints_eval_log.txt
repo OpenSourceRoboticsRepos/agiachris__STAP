@@ -1,0 +1,109 @@
+[eval] 13:38:25 greedy hook_reach/task0 n=50
+Successes: 26 / 50
+[eval] 13:40:34 greedy hook_reach/task1 n=50
+Successes: 26 / 50
+[eval] 13:43:10 greedy hook_reach/task2 n=50
+Successes: 7 / 50
+[eval] 13:44:59 greedy constrained_packing/task0 n=50
+Successes: 1 / 50
+[eval] 13:47:37 greedy constrained_packing/task1 n=50
+Successes: 1 / 50
+[eval] 13:51:44 greedy constrained_packing/task2 n=50
+Successes: 0 / 50
+[eval] 13:55:53 greedy rearrangement_push/task0 n=50
+Successes: 11 / 50
+[eval] 13:58:53 greedy rearrangement_push/task1 n=50
+Successes: 16 / 50
+[eval] 14:02:28 greedy rearrangement_push/task2 n=50
+Successes: 4 / 50
+[eval] 14:05:52 irl_policy_cem hook_reach/task0 n=20
+Successes: 17 / 20
+[eval] 14:09:10 irl_policy_cem hook_reach/task1 n=20
+Successes: 14 / 20
+[eval] 14:14:34 irl_policy_cem hook_reach/task2 n=20
+Successes: 10 / 20
+[eval] 14:19:59 irl_policy_cem constrained_packing/task0 n=20
+Successes: 20 / 20
+[eval] 14:23:37 irl_policy_cem constrained_packing/task1 n=20
+Successes: 19 / 20
+[eval] 14:32:33 irl_policy_cem constrained_packing/task2 n=20
+Successes: 16 / 20
+[eval] 14:52:07 irl_policy_cem rearrangement_push/task0 n=20
+Successes: 17 / 20
+[eval] 14:55:57 irl_policy_cem rearrangement_push/task1 n=20
+Successes: 16 / 20
+[eval] 15:04:52 irl_policy_cem rearrangement_push/task2 n=20
+Successes: 14 / 20
+[eval] 15:23:59 policy_cem hook_reach/task0 n=20
+Successes: 16 / 20
+[eval] 15:26:28 policy_cem hook_reach/task1 n=20
+Successes: 16 / 20
+[eval] 15:30:13 policy_cem hook_reach/task2 n=20
+Successes: 11 / 20
+[eval] 15:33:43 policy_cem constrained_packing/task0 n=20
+Successes: 1 / 20
+[eval] 15:34:58 policy_cem constrained_packing/task1 n=20
+Successes: 0 / 20
+[eval] 15:37:33 policy_cem constrained_packing/task2 n=20
+Successes: 0 / 20
+[eval] 15:40:50 policy_cem rearrangement_push/task0 n=20
+Successes: 18 / 20
+[eval] 15:43:35 policy_cem rearrangement_push/task1 n=20
+Successes: 15 / 20
+[eval] 15:48:59 policy_cem rearrangement_push/task2 n=20
+Successes: 2 / 20
+[eval] 15:57:16 policy_shooting hook_reach/task0 n=8
+Successes: 6 / 8
+[eval] 15:58:24 policy_shooting hook_reach/task1 n=8
+Successes: 7 / 8
+[eval] 16:00:04 policy_shooting hook_reach/task2 n=8
+Successes: 1 / 8
+[eval] 16:01:15 policy_shooting constrained_packing/task0 n=8
+Successes: 0 / 8
+[eval] 16:01:51 policy_shooting constrained_packing/task1 n=8
+Successes: 0 / 8
+[eval] 16:02:46 policy_shooting constrained_packing/task2 n=8
+Successes: 0 / 8
+[eval] 16:04:34 policy_shooting rearrangement_push/task0 n=8
+Successes: 6 / 8
+[eval] 16:05:43 policy_shooting rearrangement_push/task1 n=8
+Successes: 2 / 8
+[eval] 16:07:31 policy_shooting rearrangement_push/task2 n=8
+Successes: 0 / 8
+[eval] 16:10:19 random_cem hook_reach/task0 n=8
+Successes: 7 / 8
+[eval] 16:11:20 random_cem hook_reach/task1 n=8
+Successes: 3 / 8
+[eval] 16:12:41 random_cem hook_reach/task2 n=8
+Successes: 2 / 8
+[eval] 16:13:46 random_cem constrained_packing/task0 n=8
+Successes: 2 / 8
+[eval] 16:14:26 random_cem constrained_packing/task1 n=8
+Successes: 0 / 8
+[eval] 16:15:31 random_cem constrained_packing/task2 n=8
+Successes: 0 / 8
+[eval] 16:16:59 random_cem rearrangement_push/task0 n=8
+Successes: 7 / 8
+[eval] 16:18:04 random_cem rearrangement_push/task1 n=8
+Successes: 2 / 8
+[eval] 16:19:20 random_cem rearrangement_push/task2 n=8
+Successes: 1 / 8
+[eval] 16:21:25 random_shooting hook_reach/task0 n=8
+Successes: 5 / 8
+[eval] 16:22:17 random_shooting hook_reach/task1 n=8
+Successes: 5 / 8
+[eval] 16:23:42 random_shooting hook_reach/task2 n=8
+Successes: 4 / 8
+[eval] 16:24:56 random_shooting constrained_packing/task0 n=8
+Successes: 1 / 8
+[eval] 16:25:35 random_shooting constrained_packing/task1 n=8
+Successes: 0 / 8
+[eval] 16:26:36 random_shooting constrained_packing/task2 n=8
+Successes: 0 / 8
+[eval] 16:27:43 random_shooting rearrangement_push/task0 n=8
+Successes: 3 / 8
+[eval] 16:28:31 random_shooting rearrangement_push/task1 n=8
+Successes: 0 / 8
+[eval] 16:29:19 random_shooting rearrangement_push/task2 n=8
+Successes: 0 / 8
+[eval] 16:30:28 done
